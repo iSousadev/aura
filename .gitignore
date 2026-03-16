@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+htmlcov/
+.hypothesis/
+
+# Virtual environments
+.venv/
+.venv311/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.envrc
+.direnv/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Frontend artifacts
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+*.local
+
+# Logs and runtime artifacts
+KMS/logs/
+KMS/memory/
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
